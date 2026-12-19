@@ -1,0 +1,36 @@
+{
+  "apps": [
+    {
+      "name": "Home Store",
+      "package": "com.jakeredden.homestore",
+      "versionUrl": "https://api.github.com/repos/OOFee/home-store/contents/version.json"
+    },
+    {
+      "name": "N3 Remap",
+      "package": "com.jakeredden.talkshutter",
+      "versionUrl": "https://api.github.com/repos/OOFee/n3-remap/contents/version.json"
+    },
+    {
+      "name": "Notif Log",
+      "package": "com.jakeredden.notiflog",
+      "versionUrl": "https://api.github.com/repos/OOFee/notif-log/contents/version.json"
+    },
+    {
+      "name": "Flip Cover",
+      "package": "com.jakeredden.flipcover",
+      "versionUrl": "https://api.github.com/repos/OOFee/flip-cover/contents/version.json"
+    },
+    {
+      "name": "App Hound",
+      "package": "com.jakeredden.apphound",
+      "versionUrl": "https://api.github.com/repos/OOFee/app-hound/contents/version.json",
+      "key": "com.jakeredden.apphound"
+    },
+    {
+      "name": "App Hound Starter",
+      "package": "com.jakeredden.houndstarter",
+      "versionUrl": "https://api.github.com/repos/OOFee/app-hound/contents/version.json",
+      "key": "com.jakeredden.houndstarter"
+    }
+  ]
+}
