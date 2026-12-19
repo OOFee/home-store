@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
-  "apk": "https://github.com/OOFee/home-store/releases/download/v2/home-store.apk",
-  "notes": "Read app list from the CDN so it works on mobile data"
+  "versionCode": 3,
+  "versionName": "1.2",
+  "apk": "https://github.com/OOFee/home-store/releases/download/v3/home-store.apk",
+  "notes": "Store look: app icons, descriptions and what each app can access"
 }
