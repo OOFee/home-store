@@ -3,34 +3,69 @@
     {
       "name": "Home Store",
       "package": "com.jakeredden.homestore",
-      "versionUrl": "https://raw.githubusercontent.com/OOFee/home-store/main/version.json"
+      "versionUrl": "https://raw.githubusercontent.com/OOFee/home-store/main/version.json",
+      "desc": "Installs, updates and reinstalls every app we made, from one place.",
+      "access": [
+        {"icon": "globe", "label": "Internet, to check for updates"},
+        {"icon": "download", "label": "Installs apps"},
+        {"icon": "grid", "label": "Sees which of our apps are installed"}
+      ]
     },
     {
       "name": "N3 Remap",
       "package": "com.jakeredden.talkshutter",
-      "versionUrl": "https://raw.githubusercontent.com/OOFee/n3-remap/main/version.json"
+      "versionUrl": "https://raw.githubusercontent.com/OOFee/n3-remap/main/version.json",
+      "desc": "Remaps the Nothing Ear (3) case button, adds per-app actions, and helps find a lost earbud.",
+      "access": [
+        {"icon": "bluetooth", "label": "Bluetooth, to talk to the earbuds"},
+        {"icon": "pin", "label": "Location, to save where a lost earbud was"},
+        {"icon": "globe", "label": "Internet, to check for updates"},
+        {"icon": "download", "label": "Installs apps"}
+      ]
     },
     {
       "name": "Notif Log",
       "package": "com.jakeredden.notiflog",
-      "versionUrl": "https://raw.githubusercontent.com/OOFee/notif-log/main/version.json"
+      "versionUrl": "https://raw.githubusercontent.com/OOFee/notif-log/main/version.json",
+      "desc": "A searchable history of your notifications, kept on the phone. Nothing leaves it.",
+      "access": [
+        {"icon": "bell", "label": "Notification access, to record them"},
+        {"icon": "globe", "label": "Internet, to check for updates"},
+        {"icon": "download", "label": "Installs apps"}
+      ]
     },
     {
       "name": "Flip Cover",
       "package": "com.jakeredden.flipcover",
-      "versionUrl": "https://raw.githubusercontent.com/OOFee/flip-cover/main/version.json"
+      "versionUrl": "https://raw.githubusercontent.com/OOFee/flip-cover/main/version.json",
+      "desc": "Your own cover-screen app and widgets for the Galaxy Z Flip.",
+      "access": [
+        {"icon": "bell", "label": "Notification access, for the widget"},
+        {"icon": "globe", "label": "Internet, to check for updates"},
+        {"icon": "download", "label": "Installs apps"}
+      ]
     },
     {
       "name": "App Hound",
       "package": "com.jakeredden.apphound",
       "versionUrl": "https://raw.githubusercontent.com/OOFee/app-hound/main/version.json",
-      "key": "com.jakeredden.apphound"
+      "key": "com.jakeredden.apphound",
+      "desc": "Shows which apps use location, camera, contacts and more, with allow and block. Stays offline.",
+      "access": [
+        {"icon": "grid", "label": "Sees installed apps and their permissions"}
+      ]
     },
     {
       "name": "App Hound Starter",
       "package": "com.jakeredden.houndstarter",
       "versionUrl": "https://raw.githubusercontent.com/OOFee/app-hound/main/version.json",
-      "key": "com.jakeredden.houndstarter"
+      "key": "com.jakeredden.houndstarter",
+      "desc": "Keeps App Hound running after a restart and installs its updates.",
+      "access": [
+        {"icon": "globe", "label": "Internet, to check for updates"},
+        {"icon": "download", "label": "Installs apps"},
+        {"icon": "lock", "label": "A secure setting, to re-enable App Hound"}
+      ]
     }
   ]
 }
