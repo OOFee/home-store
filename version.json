@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
-  "apk": "https://github.com/OOFee/home-store/releases/download/v3/home-store.apk",
-  "notes": "Store look: app icons, descriptions and what each app can access"
+  "versionCode": 4,
+  "versionName": "1.3",
+  "apk": "https://github.com/OOFee/home-store/releases/download/v4/home-store.apk",
+  "notes": "Name back to plain."
 }
